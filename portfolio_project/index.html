@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Thythala Sagar – Full Stack Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+<div id="cursor-trail"></div>
+
+<!-- Background -->
+<div class="bg-blob blob1"></div>
+<div class="bg-blob blob2"></div>
+<div class="bg-blob blob3"></div>
+<canvas id="particles-canvas"></canvas>
+
+<!-- ─── NAV ─── -->
+<nav>
+  <div class="nav-logo">T.Sagar</div>
+  <ul class="nav-links">
+    <li class="active"><a href="#home">Home</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ─── HERO ─── -->
+<section id="home">
+  <div class="hero-left">
+    <div class="hero-greeting">Hello, I'm</div>
+    <h1 class="hero-name">
+      <span class="first">Thythala</span>
+      <span class="last">Sagar</span>
+    </h1>
+    <div class="hero-title-wrap">
+      <span class="typewriter-wrap">Full Stack Developer &amp; AI Specialist</span>
+    </div>
+    <p class="hero-bio">
+      Aspiring Full Stack Developer specializing in AI-powered systems. Building scalable, secure web applications with Java, Spring Boot, Angular &amp; React — fusing modern engineering with intelligent automation.
+    </p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-3d-primary">View Projects</a>
+      <a href="#contact" class="btn-3d-outline">Hire Me</a>
+    </div>
+    <div class="hero-socials">
+      <a href="mailto:thythalasagar5555@gmail.com" class="social-btn" title="Email">✉</a>
+      <a href="https://www.linkedin.com/in/thythala-sagar-982116354/" target="_blank" rel="noopener" class="social-btn" title="LinkedIn">in</a>
+      <a href="https://github.com/sagar5189" target="_blank" rel="noopener" class="social-btn" title="GitHub">⌥</a>
+      <a href="tel:+919390308470" class="social-btn" title="Phone">☎</a>
+    </div>
+    <div class="stats-bar">
+      <div class="stat-item">
+        <div class="stat-num">3+</div>
+        <div class="stat-label">Projects</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <div class="stat-num">9.1</div>
+        <div class="stat-label">CGPA</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <div class="stat-num">96.8</div>
+        <div class="stat-label">Percentile</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="photo-outer">
+      <div class="photo-ring-deco"></div>
+      <div class="photo-inner">
+        <img src="data:image/jpeg;base64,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" alt="Thythala Sagar"/>
+      </div>
+      <span class="orbit-dot orbit-dot1"></span>
+      <span class="orbit-dot orbit-dot2"></span>
+      <span class="orbit-dot orbit-dot3"></span>
+      <div class="photo-badge-float">
+        Full Stack Dev<br/>AI Specialist
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── SKILLS ─── -->
+<section id="skills">
+  <div class="section-label reveal">Technical Expertise</div>
+  <h2 class="section-title reveal">Skills &amp; Technologies</h2>
+  <div class="section-line reveal"></div>
+  <div class="skills-grid">
+    <div class="skill-card reveal d1"><div class="skill-card-icon">⚡</div><div class="skill-card-title">Languages</div><div class="skill-tags"><span class="skill-tag">Java</span><span class="skill-tag">Python</span><span class="skill-tag">JavaScript</span></div></div>
+    <div class="skill-card reveal d2"><div class="skill-card-icon">🎨</div><div class="skill-card-title">Frontend</div><div class="skill-tags"><span class="skill-tag">HTML</span><span class="skill-tag">CSS</span><span class="skill-tag">Angular</span><span class="skill-tag">React.js</span><span class="skill-tag">Angular Material</span></div></div>
+    <div class="skill-card reveal d3"><div class="skill-card-icon">🔧</div><div class="skill-card-title">Backend</div><div class="skill-tags"><span class="skill-tag">Spring Boot</span><span class="skill-tag">Node.js</span><span class="skill-tag">Spring Security</span><span class="skill-tag">Hibernate</span></div></div>
+    <div class="skill-card reveal d4"><div class="skill-card-icon">🗄️</div><div class="skill-card-title">Database &amp; API</div><div class="skill-tags"><span class="skill-tag">MySQL</span><span class="skill-tag">REST APIs</span><span class="skill-tag">JWT Auth</span><span class="skill-tag">RBAC</span></div></div>
+    <div class="skill-card reveal d5"><div class="skill-card-icon">🛠️</div><div class="skill-card-title">Tools</div><div class="skill-tags"><span class="skill-tag">Git</span><span class="skill-tag">GitHub</span><span class="skill-tag">Postman</span><span class="skill-tag">Swagger</span></div></div>
+    <div class="skill-card reveal d6"><div class="skill-card-icon">🤖</div><div class="skill-card-title">AI &amp; ML</div><div class="skill-tags"><span class="skill-tag">ML Concepts</span><span class="skill-tag">AI Tools</span><span class="skill-tag">Generative AI</span><span class="skill-tag">LLMs</span><span class="skill-tag">Vertex AI</span></div></div>
+  </div>
+</section>
+
+<!-- ─── PROJECTS ─── -->
+<section id="projects">
+  <div class="section-label reveal">What I've Built</div>
+  <h2 class="section-title reveal">Featured Projects</h2>
+  <div class="section-line reveal"></div>
+  <div class="projects-grid">
+    <div class="project-card reveal d1">
+      <div class="project-card-top"></div>
+      <div class="project-num">01</div>
+      <div class="project-card-body">
+        <div class="tech-chips"><span class="tech-chip">Java</span><span class="tech-chip">Spring Boot</span><span class="tech-chip">Spring Security</span><span class="tech-chip">JWT</span><span class="tech-chip">MySQL</span></div>
+        <h3 class="project-title">Secure Bookstore Management System</h3>
+        <ul class="project-desc">
+          <li>Developed secure REST APIs for books, users, and orders</li>
+          <li>Implemented JWT authentication and role-based access</li>
+          <li>Added pagination, search, and order tracking</li>
+        </ul>
+      </div>
+    </div>
+    <div class="project-card reveal d2">
+      <div class="project-card-top"></div>
+      <div class="project-num">02</div>
+      <div class="project-card-body">
+        <div class="tech-chips"><span class="tech-chip">Java</span><span class="tech-chip">Spring Boot</span><span class="tech-chip">React.js</span><span class="tech-chip">MySQL</span></div>
+        <h3 class="project-title">Inventory &amp; Sales ERP System</h3>
+        <ul class="project-desc">
+          <li>Built full-stack ERP system for inventory and sales</li>
+          <li>Developed dashboards and reporting features</li>
+          <li>Integrated backend APIs with responsive frontend</li>
+        </ul>
+      </div>
+    </div>
+    <div class="project-card reveal d3">
+      <div class="project-card-top"></div>
+      <div class="project-num">03</div>
+      <div class="project-card-body">
+        <div class="tech-chips"><span class="tech-chip">Java</span><span class="tech-chip">Spring Boot</span><span class="tech-chip">Angular</span><span class="tech-chip">MySQL</span></div>
+        <h3 class="project-title">Intern &amp; Batch Management System</h3>
+        <ul class="project-desc">
+          <li>Developed system for intern and batch management</li>
+          <li>Implemented CRUD operations and filtering</li>
+          <li>Built responsive UI using Angular</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── EXPERIENCE ─── -->
+<section id="experience">
+  <div class="section-label reveal">Work History</div>
+  <h2 class="section-title reveal">Experience</h2>
+  <div class="section-line reveal"></div>
+  <div class="exp-card reveal">
+    <div class="exp-left">
+      <div class="exp-company">Skybrisk</div>
+      <div class="exp-duration">3 Months</div>
+    </div>
+    <div>
+      <div class="exp-role">Software Development Intern</div>
+      <ul class="exp-points">
+        <li>Worked on real-world full stack development tasks</li>
+        <li>Built projects using modern technologies</li>
+        <li>Improved problem-solving and GitHub project handling</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CERTIFICATIONS ─── -->
+<section id="certifications">
+  <div class="section-label reveal">Credentials</div>
+  <h2 class="section-title reveal">Certifications</h2>
+  <div class="section-line reveal"></div>
+  <div class="certs-grid">
+    <div class="cert-item reveal d1"><div class="cert-icon">🏛️</div><div><div class="cert-name">Java for Beginners</div><div class="cert-issuer">Infosys Springboard</div></div></div>
+    <div class="cert-item reveal d2"><div class="cert-icon">🌐</div><div><div class="cert-name">Frontend Web Developer Bootcamp</div><div class="cert-issuer">Udemy</div></div></div>
+    <div class="cert-item reveal d3"><div class="cert-icon">📜</div><div><div class="cert-name">JavaScript (Intermediate)</div><div class="cert-issuer">HackerRank</div></div></div>
+    <div class="cert-item reveal d4"><div class="cert-icon">⚙️</div><div><div class="cert-name">AI Tools Workshop</div><div class="cert-issuer">B10X</div></div></div>
+    <div class="cert-item reveal d5"><div class="cert-icon">🤖</div><div><div class="cert-name">Generative AI &amp; LLMs</div><div class="cert-issuer">Google AI</div></div></div>
+    <div class="cert-item reveal d6"><div class="cert-icon">☁️</div><div><div class="cert-name">Responsible AI &amp; Vertex AI</div><div class="cert-issuer">Google AI</div></div></div>
+  </div>
+</section>
+
+<!-- ─── ACHIEVEMENTS ─── -->
+<section id="achievements">
+  <div class="section-label reveal">Recognition</div>
+  <h2 class="section-title reveal">Achievements</h2>
+  <div class="section-line reveal"></div>
+  <div class="ach-grid">
+    <div class="ach-card reveal d1"><span class="ach-icon">🏆</span><p><strong>96.81 Percentile</strong> in Naukri Campus Young Turks 2025 — national-level talent assessment.</p></div>
+    <div class="ach-card reveal d2"><span class="ach-icon">🥇</span><p><strong>Top 20</strong> in Mohan Babu University Hackathon among 100+ participants.</p></div>
+    <div class="ach-card reveal d3"><span class="ach-icon">💻</span><p>Active participant in <strong>hackathons and coding competitions</strong> across multiple platforms.</p></div>
+  </div>
+</section>
+
+<!-- ─── EDUCATION ─── -->
+<section id="education">
+  <div class="section-label reveal">Academic Background</div>
+  <h2 class="section-title reveal">Education</h2>
+  <div class="section-line reveal"></div>
+  <div class="edu-card reveal">
+    <div>
+      <div class="edu-degree">B.Tech — Computer Science Engineering</div>
+      <div class="edu-inst">Mohan Babu University, Tirupati, India</div>
+      <div class="edu-period">2023 – 2027</div>
+    </div>
+    <div class="cgpa-badge">
+      <div class="cgpa-num">9.1</div>
+      <div class="cgpa-label">CGPA</div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── SOFT SKILLS ─── -->
+<section id="softskills">
+  <div class="section-label reveal">Personal Traits</div>
+  <h2 class="section-title reveal">Soft Skills</h2>
+  <div class="section-line reveal"></div>
+  <div class="soft-pills">
+    <div class="soft-pill reveal d1">💬 Communication</div>
+    <div class="soft-pill reveal d2">🤝 Team Collaboration</div>
+    <div class="soft-pill reveal d3">🧩 Problem Solving</div>
+    <div class="soft-pill reveal d4">⏰ Time Management</div>
+    <div class="soft-pill reveal d5">🔄 Adaptability</div>
+    <div class="soft-pill reveal d6">📚 Self-Learning</div>
+    <div class="soft-pill reveal d1">🔍 Attention to Detail</div>
+    <div class="soft-pill reveal d2">🏆 Leadership</div>
+  </div>
+</section>
+
+<!-- ─── CONTACT ─── -->
+<section id="contact">
+  <div class="section-label reveal">Let's Connect</div>
+  <div class="contact-grid">
+    <div class="reveal-left">
+      <h2 class="contact-headline">Open to Opportunities &amp; Collaborations</h2>
+      <p class="contact-sub">Currently seeking internship and full-time roles as a Full Stack Developer. Whether you have a project idea or job opening — let's build something amazing together!</p>
+      <div class="contact-cta">
+        <a href="mailto:thythalasagar5555@gmail.com" class="btn-3d-primary">Send Message</a>
+      </div>
+    </div>
+    <div class="contact-items reveal-right">
+      <a href="mailto:thythalasagar5555@gmail.com" class="contact-item">
+        <div class="contact-icon">✉</div>
+        <div><div class="contact-label">Email</div><div class="contact-val">thythalasagar5555@gmail.com</div></div>
+      </a>
+      <a href="tel:+919390308470" class="contact-item">
+        <div class="contact-icon">📱</div>
+        <div><div class="contact-label">Phone</div><div class="contact-val">+91 93903 08470</div></div>
+      </a>
+      <a href="https://www.linkedin.com/in/thythala-sagar-982116354/" target="_blank" rel="noopener" class="contact-item">
+        <div class="contact-icon">in</div>
+        <div><div class="contact-label">LinkedIn</div><div class="contact-val">View Profile →</div></div>
+      </a>
+      <a href="https://github.com/sagar5189" target="_blank" rel="noopener" class="contact-item">
+        <div class="contact-icon">⌥</div>
+        <div><div class="contact-label">GitHub</div><div class="contact-val">View Repositories →</div></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &lt;/&gt; Crafted with passion by Thythala Sagar · Tirupati, India · 2025
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
